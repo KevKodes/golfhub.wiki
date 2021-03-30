@@ -13,7 +13,7 @@ Route showing a form for new users sign up.
 ### `/my/dashboard`
 Route displaying a user's personal feed.
 
-## `/my/stats`
+### `/my/stats`
 Route displaying the user's handicap and historical statistics
 
 ### `/add_score`
