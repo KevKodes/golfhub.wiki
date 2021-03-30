@@ -50,6 +50,8 @@
 | courseId | integer | Foreign Key, Not Null |
 | frontYardage | integer | Not Null |
 | backYardage | integer | Not Null |
+| slope | integer | Not Null |
+| rating | integer | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
@@ -78,24 +80,6 @@
 * Migration `hasMany` `Rounds` association.
 * Migration `hasMany` `Ratings` association.
   
-***
-
-## Ratings
-
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| teeboxId | integer | Foreign Key, Not Null |
-| courseId | integer | Foreign Key, Not Null |
-| slope | integer | Not Null |
-| rating | integer | Not Null |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
-
-### Model Associations:
-* `courseId` references `Courses` table.
-* `teeboxId` references `Teeboxes` table.
-
 ***
 
 ## Scores
