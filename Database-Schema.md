@@ -15,12 +15,46 @@
 
 ### Model Associations:
 * Unique index on `[username, email]`
-* Migration `hasMany` `Posts` association.
-* Migration `hasMany` `Comments` association.
-* Migration `hasMany` `Likes` association.
+* Migration `hasMany` `Scores` association.
 
 ***
 
+## Scores
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| courseId | integer | Foreign Key, Not Null |
+| roundDate | datetime | Not Null |
+| teebox | text | Not Null |
+| scorecard | json | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* `userId` references `Users` table.
+* `courseId` references `Courses` table.
+* Migration `belongsTo` `Users` association.
+* Migration `belongsTo` `Courses` association.
+
+***
+
+## Courses
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| courseName | varchar | Not Null, Unique, 70 chars or less |
+| description | varchar | 5000 chars or less |
+| imageUrl | text | Not Null |
+| ratings | json | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* Unique index on `[courseName]`
+* Migration `hasMany` `Scores` association.
   
 ***
 ## Visual Aid
