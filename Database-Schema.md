@@ -9,7 +9,7 @@
 | userName | varchar | Not Null, Unique, 30 chars or less |
 | email | varchar | Not Null, Unique, 50 chars or less |
 | hashedPassword | string.binary | Not Null |
-| profileImageURL | text | Nullable |
+| profileImageURL | varchar | Nullable |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
@@ -27,7 +27,7 @@
 | userId | integer | Foreign Key, Not Null |
 | courseId | integer | Foreign Key, Not Null |
 | roundDate | datetime | Not Null |
-| teebox | text | Not Null |
+| teebox | varchar | Not Null |
 | scorecard | json | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
@@ -49,7 +49,7 @@
 | address | varchar | Not Null, 100 chars or less |
 | location | varchar | Not Null, 30 chars or less |
 | description | varchar | 5000 chars or less |
-| imageURL | text | Not Null |
+| imageURL | varchar | Not Null |
 | ratings | json | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
