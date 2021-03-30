@@ -49,7 +49,7 @@
 | address | varchar | Not Null, 100 chars or less |
 | location | varchar | Not Null, 30 chars or less |
 | description | varchar | 5000 chars or less |
-| imageUrl | text | Not Null |
+| imageURL | text | Not Null |
 | ratings | json | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
