@@ -126,6 +126,7 @@
 | teeboxId | integer | Foreign Key, Not Null |
 | holeNumber | integer | Not Null |
 | yardage | integer | Not Null |
+| handicap | integer | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
