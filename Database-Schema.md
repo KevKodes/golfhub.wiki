@@ -27,7 +27,7 @@
 | userId | integer | Foreign Key, Not Null |
 | courseId | integer | Foreign Key, Not Null |
 | roundDate | datetime | Not Null |
-| teebox | varchar | Not Null |
+| teebox | varchar | Not Null, 50 characters or less |
 | scorecard | json | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
