@@ -19,7 +19,7 @@
 
 ***
 
-## Scores
+## Rounds
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
@@ -27,8 +27,7 @@
 | userId | integer | Foreign Key, Not Null |
 | courseId | integer | Foreign Key, Not Null |
 | roundDate | datetime | Not Null |
-| teebox | varchar | Not Null, 50 characters or less |
-| scorecard | json | Not Null |
+| teeboxId | integer | Not Null, 50 characters or less |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
@@ -36,6 +35,24 @@
 * `userId` references `Users` table.
 * `courseId` references `Courses` table.
 * Migration `belongsTo` `Users` association.
+* Migration `belongsTo` `Courses` association.
+
+***
+
+## Teeboxes
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| teeboxName | varchar | Not Null, 30 chars or less |
+| courseId | integer | Foreign Key, Not Null |
+| frontYardage | integer | Not Null |
+| backYardage | integer | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* `courseId` references `Courses` table.
 * Migration `belongsTo` `Courses` association.
 
 ***
@@ -56,6 +73,64 @@
 
 ### Model Associations:
 * Unique index on `[courseName]`
-* Migration `hasMany` `Scores` association.
+* Migration `hasMany` `Teeboxes` association.
+* Migration `hasMany` `Rounds` association.
+* Migration `hasMany` `Ratings` association.
   
+***
 
+## Ratings
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| teeboxId | integer | Foreign Key, Not Null |
+| courseId | integer | Foreign Key, Not Null |
+| slope | integer | Not Null |
+| rating | integer | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* `courseId` references `Courses` table.
+* `teeboxId` references `Teeboxes` table.
+
+***
+
+## Scores
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| roundId | integer | Foreign Key, Not Null |
+| holeId | integer | Foreign Key, Not Null |
+| score | integer | Not Null |
+| numPutts | integer | Not Null |
+| fairway | boolean | Nullable |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* `roundId` references `Rounds` table.
+* `holeId` references `Holes` table.
+
+***
+
+## Holes
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| courseId | integer | Foreign Key, Not Null |
+| teeboxId | integer | Foreign Key, Not Null |
+| holeNumber | integer | Not Null |
+| yardage | integer | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* `courseId` references `Courses` table.
+* `teeboxId` references `Teeboxes` table.
+* Migration `hasMany` `Scores` association.
+
+***
