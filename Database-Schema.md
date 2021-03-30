@@ -46,6 +46,8 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | courseName | varchar | Not Null, Unique, 70 chars or less |
+| address | varchar | Not Null, 100 chars or less |
+| location | varchar | Not Null, 30 chars or less |
 | description | varchar | 5000 chars or less |
 | imageUrl | text | Not Null |
 | ratings | json | Not Null |
