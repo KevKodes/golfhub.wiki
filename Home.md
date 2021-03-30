@@ -1,6 +1,6 @@
 Welcome to the golfhub wiki!
 
-## [Feature List](https://github.com/KevKodes/golfhub/wiki/features)
+## [Feature List](https://github.com/KevKodes/golfhub/wiki/Feature-List)
 List of features needed for the minimum viable product
 
 ## [Database Schema](https://github.com/KevKodes/golfhub/wiki/Database-Schema)
