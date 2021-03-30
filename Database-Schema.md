@@ -69,7 +69,6 @@
 | location | varchar | Not Null, 30 chars or less |
 | description | varchar | 5000 chars or less |
 | imageURL | varchar | Not Null |
-| ratings | json | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
