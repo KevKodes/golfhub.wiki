@@ -56,8 +56,4 @@
 * Unique index on `[courseName]`
 * Migration `hasMany` `Scores` association.
   
-***
-## Visual Aid
-![Schema](https://drawsql.app/aaprojects/diagrams/golfhub)
-***
 
