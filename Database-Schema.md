@@ -25,7 +25,6 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | userId | integer | Foreign Key, Not Null |
-| courseId | integer | Foreign Key, Not Null |
 | teeboxId | integer | Foreign Key, Not Null |
 | roundDate | datetime | Not Null |
 | createdAt | datetime | Not Null |
@@ -33,10 +32,8 @@
 
 ### Model Associations:
 * `userId` references `Users` table.
-* `courseId` references `Courses` table.
 * `teeboxId` references `Teeboxes` table.
 * Migration `belongsTo` `Users` association.
-* Migration `belongsTo` `Courses` association.
 * Migration `belongsTo` `Teeboxes` association.
 
 ***
@@ -106,7 +103,6 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| courseId | integer | Foreign Key, Not Null |
 | teeboxId | integer | Foreign Key, Not Null |
 | holeNumber | integer | Not Null |
 | par | integer | Not Null |
@@ -116,7 +112,6 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* `courseId` references `Courses` table.
 * `teeboxId` references `Teeboxes` table.
 * Migration `hasMany` `Scores` association.
 
