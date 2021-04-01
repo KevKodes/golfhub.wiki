@@ -21,7 +21,7 @@ Route displaying the user's handicap and historical statistics
 ### `/add_score`
 Route for the logged in user to add round scores
 
-### `/course/:courseName`
+### `/course/:courseId`
 Route showing information for a golf course
    * Course name
    * Course location (address and google maps view)
@@ -30,8 +30,8 @@ Route showing information for a golf course
    * Score card
    * Course length, par, rating, and slope
 
-### `/course/:courseName/feed`
+### `/course/:courseId/feed`
 Feed of user comments and photos for the specified golf course
 
-### `/course/:courseName/explore` (Bonus)
+### `/course/:courseId/explore` (Bonus)
 Displays hole-by-hole distances for the course
