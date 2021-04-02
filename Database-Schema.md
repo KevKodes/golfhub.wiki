@@ -10,6 +10,8 @@
 | email | varchar | Not Null, Unique, 50 chars or less |
 | hashedPassword | string.binary | Not Null |
 | profileImageURL | varchar | Nullable |
+| location | varchar | Nullable |
+| homeCourse | varchar | Nullable |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
