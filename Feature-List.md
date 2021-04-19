@@ -12,8 +12,6 @@
    * Logged in users can view statistics based on past rounds
 ## 5. Find Courses
    * Logged in users can search for courses and view course information
-## 6. Course Feeds
-   * Logged in users can post photos and comments on courses
 ## 7. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
@@ -23,9 +21,9 @@
    * Discussion of two features that show off the team's technical abilities
    * Discussion of both challenges faced and the way the team solved them
    * Code snippets to highlight the best code
+## 6. Bonus - Course Feeds
+   * Logged in users can post photos and comments on courses
 ## 8. Bonus - Course Preview
    * View courses hole-by-hole in google maps
-## 9. Bonus - On Course GPS
-   * View distance to pin for each hole from mobile device
 ## 10. Bonus - Find Partners
    * Logged in users can find golfers near them and schedule rounds together
