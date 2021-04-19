@@ -30,7 +30,7 @@ Route showing information for a golf course
    * Score card
    * Course length, par, rating, and slope
 
-### `/course/:courseId/feed`
+### `/course/:courseId/feed` (Bonus)
 Feed of user comments and photos for the specified golf course
 
 ### `/course/:courseId/explore` (Bonus)
